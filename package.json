@@ -73,7 +73,7 @@
     "prisma": "^5.19.1",
     "rollup-plugin-visualizer": "^5.12.1",
     "typescript": "^5.9.2",
-    "vite": "^7.3.1",
+    "vite": "^7.3.8",
     "vitest": "^5.0.5"
   },
   "author": "a.agostini.fr@gmail.com",
