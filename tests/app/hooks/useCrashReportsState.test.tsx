@@ -22,7 +22,7 @@ describe("useCrashReportsState", () => {
         await waitFor(() => {
             const nextCount = Number(screen.getByTestId("count").textContent ?? "0");
             expect(nextCount).toBe(initialCount + 1);
+            expect(count).toBe(initialCount + 1);
         });
-        expect(count).toBe(initialCount + 1);
     });
 });
